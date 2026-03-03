@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Token Burn - Providers</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui-css@2.5.0/semantic.min.css" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "chart.js": "https://esm.sh/chart.js@4.4.7",
+      "chartjs-adapter-date-fns": "https://esm.sh/chartjs-adapter-date-fns@3.0.0?external=chart.js,date-fns",
+      "date-fns": "https://esm.sh/date-fns@3.6.0"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="sidebar" class="app-sidebar"></aside>
+    <main class="app-main">
+      <div class="page-header">
+        <h1 class="ui header page-title">Provider Breakdown</h1>
+      </div>
+
+      <div class="provider-cards" id="provider-cards"></div>
+
+      <div class="ui grid charts-grid">
+        <div class="ten wide column">
+          <div class="ui segment chart-container">
+            <div class="chart-header">
+              <h3 class="ui header">Provider Comparison</h3>
+              <div class="ui mini buttons">
+                <button class="ui button active" data-metric="tokens">Tokens</button>
+                <button class="ui button" data-metric="cost">Cost</button>
+              </div>
+            </div>
+            <div class="chart-wrapper chart-wrapper--lg">
+              <canvas id="provider-bar-chart"></canvas>
+            </div>
+          </div>
+        </div>
+        <div class="six wide column">
+          <div class="ui segment chart-container">
+            <h3 class="ui header">Cost Trends</h3>
+            <div class="chart-wrapper chart-wrapper--lg">
+              <canvas id="cost-timeline-chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ui segment">
+        <h3 class="ui header">Cost Breakdown</h3>
+        <div id="cost-table"></div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/src/pages/providers.js"></script>
+</body>
+</html>

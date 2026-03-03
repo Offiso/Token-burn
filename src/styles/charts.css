@@ -1,0 +1,66 @@
+/* ─── Chart Container Sizing ─── */
+
+.chart-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.chart-wrapper--lg {
+  height: 320px;
+}
+
+.chart-wrapper--md {
+  height: 280px;
+}
+
+.chart-wrapper--sm {
+  height: 200px;
+}
+
+.chart-wrapper canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Sparkline containers */
+.sparkline-container {
+  width: 80px;
+  height: 30px;
+  display: inline-block;
+}
+
+.sparkline-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ─── Tablet ─── */
+@media (max-width: 1024px) {
+  .chart-wrapper--lg {
+    height: 280px;
+  }
+
+  .chart-wrapper--md {
+    height: 260px;
+  }
+}
+
+/* ─── Mobile ─── */
+@media (max-width: 640px) {
+  .chart-wrapper--lg {
+    height: 220px;
+  }
+
+  .chart-wrapper--md {
+    height: 200px;
+  }
+
+  .chart-wrapper--sm {
+    height: 160px;
+  }
+}

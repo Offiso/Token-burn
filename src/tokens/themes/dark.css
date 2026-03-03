@@ -1,0 +1,54 @@
+[data-theme="dark"] {
+  /* ─── Color: Surface ─── */
+  --color-bg-page: #0c0a09;
+  --color-bg-card: #1c1917;
+  --color-bg-sidebar: #0c0a09;
+  --color-bg-input: #1c1917;
+  --color-bg-hover: #292524;
+  --color-bg-selected: #431407;
+
+  /* ─── Color: Text ─── */
+  --color-text-primary: #fafaf9;
+  --color-text-secondary: #a8a29e;
+  --color-text-tertiary: #948d88;
+  --color-text-inverse: #1c1917;
+  --color-text-on-primary: #1c1917;
+
+  /* ─── Color: Brand (brighter for dark bg, dark button text) ─── */
+  --color-brand-primary: #f97316;
+  --color-brand-primary-hover: #fb923c;
+  --color-brand-primary-active: #fdba74;
+
+  /* ─── Color: Semantic (boosted for dark bg) ─── */
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+  --color-info: #60a5fa;
+
+  /* ─── Color: Chart (boosted for dark bg) ─── */
+  --color-chart-3: #a78bfa;
+  --color-chart-4: #f87171;
+
+  /* ─── Color: Border ─── */
+  --color-border-default: #292524;
+  --color-border-strong: #44403c;
+  --color-border-focus: #f97316;
+
+  /* ─── Chart alpha (brighter for dark bg) ─── */
+  --color-chart-1-alpha: rgba(249, 115, 22, 0.25);
+  --color-chart-2-alpha: rgba(6, 182, 212, 0.25);
+  --color-chart-3-alpha: rgba(167, 139, 250, 0.25);
+  --color-chart-4-alpha: rgba(239, 68, 68, 0.25);
+  --color-chart-5-alpha: rgba(34, 197, 94, 0.25);
+  --color-chart-6-alpha: rgba(245, 158, 11, 0.25);
+
+  /* ─── Shadows (deeper for dark surfaces) ─── */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-dropdown: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.6);
+}

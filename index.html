@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Token Burn - Dashboard</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui-css@2.5.0/semantic.min.css" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "chart.js": "https://esm.sh/chart.js@4.4.7",
+      "chartjs-adapter-date-fns": "https://esm.sh/chartjs-adapter-date-fns@3.0.0?external=chart.js,date-fns",
+      "date-fns": "https://esm.sh/date-fns@3.6.0"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside id="sidebar" class="app-sidebar"></aside>
+    <main class="app-main">
+      <div class="page-header">
+        <h1 class="ui header page-title">Dashboard</h1>
+        <div class="ui compact selection dropdown" id="date-range-dropdown">
+          <input type="hidden" value="30" />
+          <i class="dropdown icon"></i>
+          <div class="text">Last 30 Days</div>
+          <div class="menu">
+            <div class="item" data-value="7">Last 7 Days</div>
+            <div class="item active" data-value="30">Last 30 Days</div>
+            <div class="item" data-value="90">Last 90 Days</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-cards" id="stat-cards"></div>
+
+      <div class="ui grid charts-grid">
+        <div class="ten wide column">
+          <div class="ui segment chart-container">
+            <h3 class="ui header">Token Burn Timeline</h3>
+            <div class="chart-wrapper chart-wrapper--lg">
+              <canvas id="burn-timeline-chart"></canvas>
+            </div>
+          </div>
+        </div>
+        <div class="six wide column">
+          <div class="ui segment chart-container">
+            <h3 class="ui header">Provider Share</h3>
+            <div class="chart-wrapper chart-wrapper--md">
+              <canvas id="provider-donut-chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ui segment">
+        <div class="chart-header">
+          <h3 class="ui header">Recent Activity</h3>
+          <div style="display: flex; gap: var(--spacing-3);">
+            <div class="ui compact selection dropdown" id="activity-provider-filter" style="white-space: nowrap;">
+              <input type="hidden" value="all" />
+              <i class="dropdown icon"></i>
+              <div class="text">All Providers</div>
+              <div class="menu" style="min-width: max-content;">
+                <div class="item active" data-value="all">All Providers</div>
+              </div>
+            </div>
+            <div class="ui compact selection dropdown" id="activity-user-filter" style="white-space: nowrap;">
+              <input type="hidden" value="all" />
+              <i class="dropdown icon"></i>
+              <div class="text">All Users</div>
+              <div class="menu" style="min-width: max-content;">
+                <div class="item active" data-value="all">All Users</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ui feed" id="activity-feed"></div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/src/pages/dashboard.js"></script>
+</body>
+</html>

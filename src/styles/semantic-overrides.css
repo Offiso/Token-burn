@@ -1,0 +1,239 @@
+/* ─── Remap Semantic UI classes to use CSS design tokens ─── */
+
+body {
+  font-family: var(--font-family-sans);
+  color: var(--color-text-primary);
+  background: var(--color-bg-page);
+}
+
+/* Segment */
+.ui.segment {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  color: var(--color-text-primary);
+  padding: var(--spacing-6);
+  margin-bottom: var(--spacing-6);
+}
+
+/* Headers */
+.ui.header {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+}
+
+.ui.header .sub.header {
+  color: var(--color-text-secondary);
+}
+
+/* Buttons */
+.ui.button {
+  border-radius: var(--radius-md);
+  font-family: var(--font-family-sans);
+  font-weight: var(--font-weight-medium);
+  transition: all var(--transition-fast);
+}
+
+.ui.primary.button,
+.ui.primary.buttons .button {
+  background: var(--color-brand-primary);
+  color: var(--color-text-on-primary);
+}
+
+.ui.primary.button:hover,
+.ui.primary.buttons .button:hover {
+  background: var(--color-brand-primary-hover);
+}
+
+.ui.primary.button:active,
+.ui.primary.buttons .button:active {
+  background: var(--color-brand-primary-active);
+}
+
+/* Tables — selectors must beat Semantic UI's .ui.celled.table / .ui.sortable.celled.table */
+.ui.table,
+.ui.celled.table {
+  color: var(--color-text-primary);
+  border-color: var(--color-border-default);
+  background: var(--color-bg-card);
+}
+
+.ui.table thead th,
+.ui.celled.table thead th,
+.ui.sortable.table thead th,
+.ui.sortable.celled.table thead th {
+  background: var(--color-bg-hover);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  border-bottom: 2px solid var(--color-border-default);
+  border-left-color: var(--color-border-default);
+}
+
+.ui.table td,
+.ui.celled.table td {
+  border-top-color: var(--color-border-default);
+  border-left-color: var(--color-border-default);
+}
+
+.ui.table tr:hover td,
+.ui.celled.table tr:hover td {
+  background: var(--color-bg-hover);
+}
+
+.ui.sortable.table,
+.ui.sortable.celled.table {
+  table-layout: fixed;
+}
+
+.ui.sortable.table thead th,
+.ui.sortable.celled.table thead th {
+  cursor: pointer;
+  user-select: none;
+}
+
+.ui.sortable.table thead th:hover,
+.ui.sortable.celled.table thead th:hover {
+  background: var(--color-bg-selected);
+}
+
+/* Dropdown */
+.ui.dropdown {
+  font-family: var(--font-family-sans);
+}
+
+.ui.selection.dropdown {
+  border-color: var(--color-border-default);
+  border-radius: var(--radius-md) !important;
+  background: var(--color-bg-input);
+  color: var(--color-text-primary);
+}
+
+.ui.selection.dropdown .menu {
+  border-color: var(--color-border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-dropdown);
+  background: var(--color-bg-card);
+  margin-top: var(--spacing-1);
+  border-top: 1px solid var(--color-border-default);
+  max-height: none;
+  overflow-y: visible;
+}
+
+.ui.selection.dropdown .menu .item {
+  color: var(--color-text-primary);
+  border-top-color: var(--color-border-default);
+}
+
+.ui.selection.dropdown .menu .item:hover {
+  background: var(--color-bg-hover);
+}
+
+.ui.selection.dropdown .menu .active.item {
+  background: var(--color-bg-selected);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Feed — selectors must beat Semantic UI's .ui.feed > .event > .content .summary .date */
+.ui.feed .event {
+  display: flex;
+  align-items: flex-start;
+}
+
+.ui.feed .event > .label {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.ui.feed .event .content .summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  color: var(--color-text-primary);
+}
+
+.ui.feed .event .content .summary .date,
+.ui.feed .event .content .meta .date,
+.ui.feed .event .content .date {
+  color: var(--color-text-tertiary);
+}
+
+.ui.feed .event .content .extra.text,
+.ui.feed .event .content .meta {
+  color: var(--color-text-secondary);
+}
+
+/* Labels */
+.ui.label {
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-sans);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Segment overflow guard for mobile */
+.ui.segment {
+  overflow: hidden;
+}
+
+/* Grid — flush outer edges with page content, equal-height columns */
+.ui.grid {
+  margin-left: calc(-1 * var(--spacing-2)) !important;
+  margin-right: calc(-1 * var(--spacing-2)) !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap;
+}
+
+.ui.grid > .column:not(.row) {
+  padding: 0 var(--spacing-2);
+  margin-bottom: var(--spacing-6);
+  display: flex !important;
+}
+
+.ui.grid > .column:not(.row) > .ui.segment {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+  .ui.grid {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .ui.grid > .column:not(.row) {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+/* Input */
+.ui.input > input {
+  border-color: var(--color-border-default);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-input);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+}
+
+.ui.input > input:focus {
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px var(--color-chart-1-alpha);
+}
+
+/* Mini buttons group */
+.ui.mini.buttons .button {
+  font-size: var(--font-size-xs);
+  padding: var(--spacing-1) var(--spacing-3);
+}
+
+.ui.mini.buttons .button.active {
+  background: var(--color-brand-primary);
+  color: var(--color-text-on-primary);
+}

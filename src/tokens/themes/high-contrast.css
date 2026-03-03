@@ -1,0 +1,45 @@
+[data-theme="high-contrast"] {
+  /* ─── Color: Brand ─── */
+  --color-brand-primary: #c2410c;
+  --color-brand-primary-hover: #9a3412;
+  --color-brand-primary-active: #7c2d12;
+
+  /* ─── Color: Semantic ─── */
+  --color-success: #166534;
+  --color-warning: #92400e;
+  --color-error: #dc2626;
+  --color-info: #1d4ed8;
+
+  /* ─── Color: Surface ─── */
+  --color-bg-page: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-sidebar: #0c0a09;
+  --color-bg-input: #ffffff;
+  --color-bg-hover: #e7e5e4;
+  --color-bg-selected: #fed7aa;
+
+  /* ─── Color: Text ─── */
+  --color-text-primary: #000000;
+  --color-text-secondary: #292524;
+  --color-text-tertiary: #44403c;
+  --color-text-inverse: #ffffff;
+
+  /* ─── Color: Border ─── */
+  --color-border-default: #44403c;
+  --color-border-strong: #1c1917;
+  --color-border-focus: #c2410c;
+
+  /* ─── Color: Chart Palette (more saturated) ─── */
+  --color-chart-1: #ea580c;
+  --color-chart-2: #0891b2;
+  --color-chart-3: #7c3aed;
+  --color-chart-4: #dc2626;
+  --color-chart-5: #16a34a;
+  --color-chart-6: #d97706;
+
+  /* ─── Shadows (stronger borders, less shadow) ─── */
+  --shadow-xs: 0 0 0 1px rgba(28, 25, 23, 0.15);
+  --shadow-sm: 0 0 0 1px rgba(28, 25, 23, 0.2);
+  --shadow-md: 0 0 0 1px rgba(28, 25, 23, 0.2), 0 2px 4px rgba(28, 25, 23, 0.1);
+  --shadow-card: 0 0 0 1px rgba(28, 25, 23, 0.15);
+}
